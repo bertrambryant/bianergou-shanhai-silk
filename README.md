@@ -8,7 +8,7 @@
 
 《山海绢像》氛围成片 · 古筝版 · 1 分 47.5 秒
 
-[在线观看](https://bertrambryant.github.io/bianergou-shanhai-silk/)
+[在线观看](https://bertrambryant.github.io/bianergou-shanhai-silk/) · [图像与短片对照](https://bertrambryant.github.io/bianergou-shanhai-silk/gallery/)
 
 ## 在 Codex 中安装
 
