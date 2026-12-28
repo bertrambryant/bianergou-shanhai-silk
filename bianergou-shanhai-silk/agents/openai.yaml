@@ -1,0 +1,12 @@
+interface:
+  display_name: bianergou shanhai silk
+  short_description: 京剧旦角与《山海经》巨兽同框，按 V8.2 或 V9 的画面特点写成中英双语 Midjourney 提示词。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
