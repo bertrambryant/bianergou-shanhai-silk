@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="山海绢像 · 氛围成片（古筝版）。京剧旦角与《山海经》异兽的影像展示。">
+  <meta property="og:title" content="山海绢像 · 氛围成片">
+  <meta property="og:description" content="古筝版 · 1 分 47 秒">
+  <meta property="og:image" content="https://bertrambryant.github.io/bianergou-shanhai-silk/showcase-cover.jpg">
+  <title>山海绢像 · 氛围成片</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #151411;
+      color: #f4e8d4;
+      font-family: system-ui, "Microsoft YaHei UI", "PingFang SC", sans-serif;
+    }
+
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      min-height: 100svh;
+      padding: clamp(1rem, 4vw, 4rem);
+      background: radial-gradient(ellipse at 50% 0, #2c261e, #151411 65%);
+    }
+
+    main {
+      max-width: 72rem;
+      margin-inline: auto;
+    }
+
+    header {
+      margin-block: clamp(0.5rem, 2vw, 1.5rem) 1.4rem;
+    }
+
+    h1 {
+      margin: 0 0 0.45rem;
+      font-family: "Songti SC", "STSong", "SimSun", serif;
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: 0.09em;
+    }
+
+    header p {
+      margin: 0;
+      color: #d7c4a8;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #100f0d;
+      border-radius: 0.35rem;
+      box-shadow: 0 1rem 4rem #0006;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 1.4rem;
+      margin-top: 0.9rem;
+    }
+
+    a {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+      color: #f4e8d4;
+      text-underline-offset: 0.32em;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: #f9c783;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>山海绢像</h1>
+      <p>氛围成片 · 古筝版</p>
+    </header>
+
+    <video controls playsinline preload="none" poster="showcase-cover.jpg" aria-label="山海绢像氛围成片古筝版">
+      <source src="showcase.mp4" type="video/mp4">
+    </video>
+
+    <nav aria-label="影片与技能">
+      <a href="https://github.com/bertrambryant/bianergou-shanhai-silk/releases/download/showcase-guzheng/shanhai-silk-showcase-guzheng.mp4">下载原画质 MP4</a>
+      <a href="https://github.com/bertrambryant/bianergou-shanhai-silk">查看 GitHub 技能仓库</a>
+    </nav>
+  </main>
+</body>
+</html>
